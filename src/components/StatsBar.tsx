@@ -40,12 +40,12 @@ export const StatsBar: React.FC<StatsBarProps> = ({ stats }) => {
           </span>
           <span className="text-slate-600">|</span>
           <a
-            href="https://1997agarwal.github.io/ReverseUI/"
+            href="https://harshit.buzz/ReverseUI/"
             target="_blank"
             rel="noopener noreferrer"
             className="text-slate-400 hover:text-cyan-400 transition-colors font-medium"
           >
-            1997agarwal.github.io/ReverseUI
+            harshit.buzz/ReverseUI
           </a>
         </div>
       </div>

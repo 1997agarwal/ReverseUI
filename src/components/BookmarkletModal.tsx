@@ -16,7 +16,7 @@ export const BookmarkletModal: React.FC<BookmarkletModalProps> = ({ isOpen, onCl
   const currentOrigin = typeof window !== 'undefined' ? window.location.origin : 'http://localhost:5174';
   const currentPath = typeof window !== 'undefined' ? window.location.pathname : '/ReverseUI/';
   const localBaseUrl = `${currentOrigin}${currentPath.endsWith('/') ? currentPath : currentPath + '/'}`;
-  const productionBaseUrl = 'https://1997agarwal.github.io/ReverseUI/';
+  const productionBaseUrl = 'https://harshit.buzz/ReverseUI/';
 
   const targetBaseUrl = useProduction ? productionBaseUrl : localBaseUrl;
 
