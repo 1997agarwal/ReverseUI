@@ -21,7 +21,7 @@ npm run preview
 ---
 
 ## Architectural Invariants
-- **Vite Base Path**: Configured as `base: '/ReverseUI/'` in `vite.config.ts` for GitHub Pages static deployment at `https://harshit.buzz/ReverseUI/`.
+- **Vite Base Path**: Configured as `base: './'` in `vite.config.ts` for GitHub Pages static deployment at `https://reverseui.harshit.buzz`.
 - **Zero Server Overhead**: The entire AST decompiler runs synchronously in the browser using web standards (`DOMParser`, `Canvas`/`SVG`, `performance.now()`).
 - **Color Quantization**: Uses the Redmean Euclidean color distance formula to accurately map human perceptual color differences between RGB colors and Tailwind CSS palettes.
 - **Spring Physics**: Solves $\zeta$ (damping ratio) and $\omega_n$ (natural frequency) from cubic-bezier curves to derive `stiffness`, `damping`, and `mass` for Framer Motion.

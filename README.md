@@ -2,9 +2,9 @@
 
 > **"Reverse Engineer Any Web Experience into Clean React + Tailwind"**
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-0ea5e9?style=for-the-badge&logo=github)](https://harshit.buzz/ReverseUI/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-0ea5e9?style=for-the-badge&logo=github)](https://reverseui.harshit.buzz)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
-[![Server Cost](https://img.shields.io/badge/Server%20Cost-%240%2Fmo%20Forever-10b981?style=for-the-badge)](https://harshit.buzz/ReverseUI/)
+[![Server Cost](https://img.shields.io/badge/Server%20Cost-%240%2Fmo%20Forever-10b981?style=for-the-badge)](https://reverseui.harshit.buzz)
 [![Stack](https://img.shields.io/badge/Stack-React%2018%20%2B%20Tailwind%20%2B%20Framer%20Motion-6366f1?style=for-the-badge)](https://vitejs.dev/)
 [![Tests](https://img.shields.io/badge/Tests-Vitest%20100%25%20Passing-emerald?style=for-the-badge)](https://vitest.dev/)
 
