@@ -10,6 +10,10 @@
 
 **ReverseUI** is a 100% client-side web application inspired by `morluto/rea` (Reverse Engineer Anything). It deconstructs any web UI snippet, minified DOM structure, or CSS animation, extracts its design tokens and motion physics, and decompiles it into clean, idiomatic **React 18 + Tailwind CSS + Framer Motion** components in under 5ms.
 
+<p align="center">
+  <img src="./docs/screenshots/preview.png" alt="ReverseUI live studio preview" width="880" />
+</p>
+
 ---
 
 ## ⚡ Key Highlights & Core Invariants
