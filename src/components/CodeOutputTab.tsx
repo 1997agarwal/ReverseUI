@@ -48,17 +48,17 @@ export const CodeOutputTab: React.FC<CodeOutputTabProps> = ({
   return (
     <div className="flex flex-col h-full bg-slate-950 font-mono text-xs">
       {/* Friendly Action Header */}
-      <div className="p-3 border-b border-slate-800 bg-slate-900/90 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2.5 font-sans">
-        <div className="flex items-center gap-2">
+      <div className="p-3 border-b border-slate-800 bg-slate-900/90 flex flex-wrap items-center justify-between gap-2 font-sans">
+        <div className="flex items-center gap-2 min-w-0">
           <FileCode className="w-4 h-4 text-cyan-400 shrink-0" />
-          <div>
-            <div className="flex items-center gap-2">
+          <div className="min-w-0">
+            <div className="flex items-center flex-wrap gap-1.5">
               <span className="font-bold text-xs text-white">{componentName}.tsx</span>
-              <span className="text-[10px] text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2 py-0.5 rounded-full font-semibold flex items-center gap-1">
-                <CheckCircle2 className="w-3 h-3" /> Production-Ready
+              <span className="text-[10px] text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2 py-0.5 rounded-full font-semibold flex items-center gap-1 whitespace-nowrap">
+                <CheckCircle2 className="w-3 h-3" /> Ready
               </span>
               {hasFramerMotion && (
-                <span className="text-[10px] text-fuchsia-400 bg-fuchsia-500/10 border border-fuchsia-500/20 px-2 py-0.5 rounded-full font-semibold">
+                <span className="text-[10px] text-fuchsia-400 bg-fuchsia-500/10 border border-fuchsia-500/20 px-2 py-0.5 rounded-full font-semibold whitespace-nowrap">
                   Framer Motion
                 </span>
               )}
@@ -72,19 +72,18 @@ export const CodeOutputTab: React.FC<CodeOutputTabProps> = ({
         <div className="flex items-center gap-2 shrink-0">
           <button
             onClick={handleCopy}
-            className="flex-1 sm:flex-none flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold bg-gradient-to-r from-cyan-500 to-indigo-600 hover:from-cyan-400 hover:to-indigo-500 text-white shadow-md shadow-cyan-500/20 transition-all active:scale-95"
+            className="flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-gradient-to-r from-cyan-500 to-indigo-600 hover:from-cyan-400 hover:to-indigo-500 text-white shadow-md shadow-cyan-500/20 transition-all active:scale-95 whitespace-nowrap"
           >
             {copied ? <Check className="w-3.5 h-3.5 text-emerald-300" /> : <Copy className="w-3.5 h-3.5" />}
-            <span>{copied ? 'Copied to Clipboard!' : 'Copy React Component'}</span>
+            <span>{copied ? 'Copied!' : 'Copy TSX'}</span>
           </button>
 
           <button
             onClick={handleDownload}
-            className="flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold bg-slate-800 hover:bg-slate-750 text-slate-300 hover:text-white border border-slate-750 transition-colors"
+            className="flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl text-xs font-semibold bg-slate-800 hover:bg-slate-750 text-slate-300 hover:text-white border border-slate-750 transition-colors"
             title="Download .tsx file"
           >
             <Download className="w-3.5 h-3.5" />
-            <span className="hidden md:inline">Download</span>
           </button>
         </div>
       </div>
